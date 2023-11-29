@@ -9,6 +9,7 @@
 ### Сайт проекта
 ### [История проекта](https://github.com/insurance-product-comparisons/Wiki-of-project/wiki/Project-history#%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
 ### [Фич-лист проекта](https://docs.google.com/spreadsheets/d/1SnHUM9IgyS_96e0AnTCcm2KMLhz7tq657Oj2-0VtGcA/edit#gid=1450262909)
+### [Технические спецификации](https://drive.google.com/drive/folders/1usUrChUyXdre1ZN4846ZSaRQiRoVWE4x?usp=sharing)
 ### [Доска Miro (Пароль: 87654321)](https://miro.com/app/board/uXjVNNdisX8=/)
 ### [Kanban доска проекта](https://github.com/orgs/insurance-product-comparisons/projects/1/views/1)
 ### [Дорожная карта проекта](https://github.com/orgs/insurance-product-comparisons/projects/1/views/2)
