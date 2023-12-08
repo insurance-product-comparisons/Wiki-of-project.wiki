@@ -13,6 +13,5 @@
 ### [Технические спецификации](https://drive.google.com/drive/folders/1usUrChUyXdre1ZN4846ZSaRQiRoVWE4x?usp=sharing)
 ### [Доска Miro (Пароль: 87654321)](https://miro.com/app/board/uXjVNNdisX8=/)
 ### [Kanban доска проекта](https://github.com/orgs/insurance-product-comparisons/projects/1/views/1)
-### [Дорожная карта проекта](https://github.com/orgs/insurance-product-comparisons/projects/1/views/2)
 ### [Полезные материалы](https://github.com/insurance-product-comparisons/Wiki-of-project/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B)
 
